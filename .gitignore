@@ -10,4 +10,16 @@ venv/
 
 # Logs
 frontend/frontend.log
-*.logp u b l i c /  
+*.log
+public/
+
+# Local runtimes, editor and agent tool files
+node/
+node22/
+node*.zip
+temp*.txt
+.Jules/
+.claude/
+antigravity/
+.cursorrules
+.mcp.json
