@@ -2,6 +2,8 @@
 
 Automated statutory label compliance scanner for packaged commodities under the Department of Consumer Affairs (DOCA), Government of India.
 
+**Paper:** Md Touseef Sumer, Mohammed Muzammil, Syed Khaja Irfan Uddin, M. A. Zahid Sofiyan. "PakkaLabel: A Hybrid Multimodal AI and Deterministic Rule Engine for Automated Legal Metrology Compliance Screening of Packaged Commodity Labels." Accepted at the 2nd Regional Conference on Emerging Trends in Engineering (RCETE 2026), CBIT Hyderabad, 20–21 November 2026; proceedings forthcoming.
+
 ## Features
 - **Multimodal AI & Deterministic Validation:** Verifies Rule 6(1)(a-f), Rule 6(11) Unit Sale Price math, and PDP font geometry according to Schedule II.
 - **Section 36 PDF Generation:** Produces court-admissible notices with SHA-256 cryptographic chain of custody.
